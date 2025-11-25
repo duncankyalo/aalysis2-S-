@@ -1,0 +1,26 @@
+{
+    "id": "0B82D4D2",
+    "path": "~/shiny/one on one/app.R",
+    "project_path": "app.R",
+    "type": "r_source",
+    "hash": "3218122729",
+    "contents": "",
+    "dirty": false,
+    "created": 1764058344632.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "8,2",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1764060001,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1764060001579,
+    "read_only": false,
+    "read_only_alternatives": []
+}

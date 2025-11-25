@@ -1,0 +1,13 @@
+name: two-
+title: two-
+username: duncankyalo
+account: duncankyalo
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16164442
+bundleId: 11229805
+url: https://duncankyalo.shinyapps.io/two-/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .Rprofile|renv.lock

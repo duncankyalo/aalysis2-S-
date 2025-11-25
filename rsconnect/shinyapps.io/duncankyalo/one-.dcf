@@ -1,0 +1,13 @@
+name: one-
+title: one-
+username: duncankyalo
+account: duncankyalo
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16164349
+bundleId: 11229758
+url: https://duncankyalo.shinyapps.io/one-/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .Rprofile|renv.lock
